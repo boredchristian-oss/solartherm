@@ -1,0 +1,12 @@
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+websockets>=12.0
+PyViCare>=2.30.0
+PyYAML>=6.0
+pydantic>=2.5.0
+python-dotenv>=1.0.0
+
+# Dev / Test
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
+httpx>=0.25.0

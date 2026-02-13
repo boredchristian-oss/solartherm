@@ -1,0 +1,13 @@
+services:
+  solartherm:
+    build: .
+    container_name: solartherm
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./config.yaml:/app/config.yaml:ro
+      - ./solartherm.log:/app/solartherm.log
+    env_file:
+      - .env
+    network_mode: host  # Für Multicast-Empfang vom SMA Energy Meter

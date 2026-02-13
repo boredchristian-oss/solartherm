@@ -1,0 +1,26 @@
+sma:
+  energy_meter_ip: "192.168.1.141"
+  multicast_group: "239.12.255.254"
+  multicast_port: 9522
+
+viessmann:
+  client_id: ""       # Aus Viessmann Developer Portal
+  email: ""
+  password: ""
+
+thresholds:
+  surplus_on: 500     # W Einspeisung ab der WP hochfährt
+  surplus_off: 200    # W Einspeisung unter der zurückgesetzt wird
+  ww_boost: 2000      # W Einspeisung ab der WW-Boost startet
+
+temperatures:
+  heating_normal: 20  # °C Raumsoll normal
+  heating_boost: 23   # °C Raumsoll bei PV-Überschuss
+  ww_normal: 48       # °C WW-Soll normal
+  ww_boost: 58        # °C WW-Soll bei Einmalladung (Vitocal 222-S)
+
+timing:
+  min_run_time: 900       # Sekunden (15 Min)
+  min_pause_time: 600     # Sekunden (10 Min)
+  active_hours: [8, 20]   # Nur zwischen 08:00 und 20:00
+  check_interval: 30      # Sekunden
